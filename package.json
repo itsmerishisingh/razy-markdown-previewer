@@ -1,0 +1,10 @@
+{
+  "name": "razy-markdown-previewer",
+  "version": "1.0.0",
+  "description": "A private browser-based Markdown editor with live preview, word count and HTML export.",
+  "type": "module",
+  "private": true,
+  "scripts": { "test": "node --test", "start": "npx --yes serve ." },
+  "author": "Rishi Singh",
+  "license": "MIT"
+}

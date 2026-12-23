@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markdown Previewer — RAZY</title>
+<meta name="description" content="A private, browser-based Markdown editor with live preview, word count and HTML export.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div>
+    <p class="eyebrow">RAZY · Developer tool</p>
+    <h1>Markdown Previewer</h1>
+  </div>
+  <div class="actions">
+    <button id="copy-html" type="button">Copy HTML</button>
+    <button id="download" type="button">Download .md</button>
+    <button id="clear" type="button" class="ghost">Clear</button>
+  </div>
+</header>
+<main class="layout">
+  <section class="pane" aria-label="Markdown editor">
+    <div class="pane-head"><span>Markdown</span><span id="stats" class="stats"></span></div>
+    <textarea id="editor" spellcheck="false" aria-label="Markdown source"></textarea>
+  </section>
+  <section class="pane" aria-label="Rendered preview">
+    <div class="pane-head"><span>Preview</span><span class="stats">Live</span></div>
+    <article id="preview" class="preview"></article>
+  </section>
+</main>
+<footer>Everything runs locally in your browser. Nothing is uploaded.</footer>
+<p id="toast" role="status" aria-live="polite"></p>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
